@@ -1,0 +1,301 @@
+﻿document;term;found;variants
+01_webrtc_codecs;codec;True;кодек
+01_webrtc_codecs;codecs;True;кодек
+01_webrtc_codecs;bitrate;True;битрейт | скорость передача данные | битовый скорость
+01_webrtc_codecs;bit rate;True;битрейт | скорость передача данные | битовый скорость
+01_webrtc_codecs;sample rate;True;частота дискретизация
+01_webrtc_codecs;audio;True;аудио | звук
+01_webrtc_codecs;video;True;видео
+01_webrtc_codecs;compression;True;сжатие
+01_webrtc_codecs;bandwidth;True;пропускной способность
+01_webrtc_codecs;network;True;сеть | сетевой
+01_webrtc_codecs;connection;True;соединение
+01_webrtc_codecs;connections;True;соединение
+01_webrtc_codecs;protocol;True;протокол
+01_webrtc_codecs;stream;True;поток
+01_webrtc_codecs;buffer;True;буфер
+01_webrtc_codecs;request;True;запрос
+01_webrtc_codecs;header;True;заголовок
+01_webrtc_codecs;browser;True;браузер
+01_webrtc_codecs;resolution;True;разрешение
+01_webrtc_codecs;frame;True;кадр
+01_webrtc_codecs;frame rate;True;частота кадр
+02_webrtc_session;codecs;True;кодек
+02_webrtc_session;audio;True;аудио
+02_webrtc_session;video;False;
+02_webrtc_session;latency;False;
+02_webrtc_session;network;True;сеть | сетевой
+02_webrtc_session;connection;True;соединение
+02_webrtc_session;protocol;True;протокол
+02_webrtc_session;protocols;True;протокол
+02_webrtc_session;session;True;сеанс | сессия
+02_webrtc_session;stream;True;поток
+02_webrtc_session;channel;True;канал
+02_webrtc_session;address;True;адрес
+02_webrtc_session;port;True;порт
+02_webrtc_session;server;True;сервер
+02_webrtc_session;response;True;ответ
+02_webrtc_session;browser;True;браузер
+03_audio_visualization;frequency;True;частота
+03_audio_visualization;waveform;True;форма волна
+03_audio_visualization;audio;True;звук | звуковой
+03_audio_visualization;buffer;True;буфер
+03_audio_visualization;frame;True;кадр
+04_http_overview;compression;True;сжатие
+04_http_overview;network;True;сеть | сетевой
+04_http_overview;connection;True;соединение
+04_http_overview;connections;True;соединение
+04_http_overview;protocol;True;протокол
+04_http_overview;protocols;True;протокол
+04_http_overview;session;True;сессия
+04_http_overview;stream;True;поток
+04_http_overview;channel;True;канал
+04_http_overview;address;False;
+04_http_overview;port;False;
+04_http_overview;server;True;сервер
+04_http_overview;client;True;клиент
+04_http_overview;proxy;True;проксить
+04_http_overview;request;True;запрос
+04_http_overview;requests;True;запрос
+04_http_overview;response;True;ответ
+04_http_overview;header;True;заголовок
+04_http_overview;headers;True;заголовок
+04_http_overview;status code;True;код состояние
+04_http_overview;cache;True;кэш | кеш | кешировать
+04_http_overview;caching;True;кеширование
+04_http_overview;browser;True;браузер
+04_http_overview;resource;True;ресурс
+04_http_overview;resources;True;ресурс
+04_http_overview;performance;True;производительность
+04_http_overview;authentication;True;аутентификация
+04_http_overview;frame;True;кадр
+04_http_overview;frames;True;кадр
+05_http_connections;bandwidth;True;пропускной способность
+05_http_connections;latency;True;задержка | время ожидание
+05_http_connections;network;True;сеть
+05_http_connections;connection;True;соединение
+05_http_connections;connections;True;соединение
+05_http_connections;persistent connection;True;постоянный соединение
+05_http_connections;protocol;True;протокол
+05_http_connections;server;True;сервер
+05_http_connections;client;True;клиент
+05_http_connections;proxy;True;проксить
+05_http_connections;request;True;запрос
+05_http_connections;requests;True;запрос
+05_http_connections;response;True;ответ
+05_http_connections;header;True;заголовок
+05_http_connections;headers;True;заголовок
+05_http_connections;browser;True;браузер
+05_http_connections;resource;True;ресурс
+05_http_connections;resources;True;ресурс
+05_http_connections;performance;True;производительность
+06_mime_types;codec;True;кодек
+06_mime_types;codecs;True;кодек
+06_mime_types;audio;True;аудио
+06_mime_types;video;True;видео
+06_mime_types;compression;True;сжатие
+06_mime_types;network;False;
+06_mime_types;server;True;сервер
+06_mime_types;response;True;ответ
+06_mime_types;header;True;заголовок
+06_mime_types;headers;True;заголовок
+06_mime_types;status code;True;код состояние
+06_mime_types;caching;False;
+06_mime_types;browser;True;браузер
+06_mime_types;user agent;True;пользовательский агент
+06_mime_types;media type;True;тип данные | медиа тип
+06_mime_types;resource;True;ресурс
+06_mime_types;resources;True;ресурс
+06_mime_types;parsing;True;синтаксический анализ
+07_http_redirects;address;True;адрес
+07_http_redirects;server;True;сервер
+07_http_redirects;request;True;запрос
+07_http_redirects;requests;True;запрос
+07_http_redirects;response;True;ответ
+07_http_redirects;header;False;
+07_http_redirects;status code;True;код статус | код ответ
+07_http_redirects;redirection;True;перенаправление | переадресация
+07_http_redirects;redirect;True;перенаправление | перенаправлять | перенаправить
+07_http_redirects;cache;True;кеш
+07_http_redirects;browser;True;браузер
+07_http_redirects;resource;True;ресурс
+07_http_redirects;resources;True;ресурс
+07_http_redirects;performance;True;производительность
+08_latency;bandwidth;False;
+08_latency;packet;True;пакет
+08_latency;latency;True;задержка | время ожидание
+08_latency;network;True;сеть
+08_latency;connection;True;соединение
+08_latency;connections;True;соединение
+08_latency;server;True;сервер
+08_latency;request;True;запрос
+08_latency;requests;True;запрос
+08_latency;response;True;ответ
+08_latency;browser;True;браузер
+08_latency;resource;True;ресурс
+08_latency;resources;True;ресурс
+08_latency;performance;True;производительность
+08_latency;memory;False;
+08_latency;resolution;False;
+09_browser_networking;video;False;
+09_browser_networking;bandwidth;False;
+09_browser_networking;packet;True;пакет
+09_browser_networking;packets;True;пакет
+09_browser_networking;latency;True;задержка
+09_browser_networking;network;True;сеть | сетевой
+09_browser_networking;connection;True;соединение
+09_browser_networking;connections;True;соединение
+09_browser_networking;session;False;
+09_browser_networking;buffer;False;
+09_browser_networking;address;True;адрес
+09_browser_networking;server;True;сервер
+09_browser_networking;client;False;
+09_browser_networking;request;True;запрос
+09_browser_networking;requests;True;запрос
+09_browser_networking;response;True;ответ
+09_browser_networking;headers;True;заголовок
+09_browser_networking;cache;True;кеш
+09_browser_networking;browser;True;браузер
+09_browser_networking;user agent;True;пользовательский агент
+09_browser_networking;resource;True;ресурс
+09_browser_networking;resources;True;ресурс
+09_browser_networking;performance;True;производительность
+09_browser_networking;rendering;True;отрисовка | рендеринг
+09_browser_networking;parsing;True;парсинга
+09_browser_networking;thread;True;поток
+09_browser_networking;main thread;True;основной поток
+09_browser_networking;memory;True;память
+09_browser_networking;resolution;True;разрешение
+10_performance;video;True;видео
+10_performance;bandwidth;False;
+10_performance;network;True;сеть | сетевой
+10_performance;buffer;True;буфер
+10_performance;server;True;сервер
+10_performance;proxy;False;
+10_performance;request;True;запрос
+10_performance;requests;True;запрос
+10_performance;response;True;ответ
+10_performance;caching;True;кеширование
+10_performance;browser;True;браузер
+10_performance;resource;True;ресурс
+10_performance;resources;True;ресурс
+10_performance;performance;True;производительность
+10_performance;rendering;True;отрисовка | рендеринг | отображение
+10_performance;parsing;False;
+10_performance;memory;True;память
+10_performance;frame;True;кадр
+10_performance;frames;True;кадр
+10_performance;frame rate;True;частота кадр
+11_media_access;audio;True;звук
+11_media_access;video;False;
+11_media_access;bandwidth;True;полоса пропускание
+11_media_access;session;True;сессия
+11_media_access;stream;True;поток
+11_media_access;address;True;адрес
+11_media_access;request;True;запрос
+11_media_access;requests;True;запрос
+11_media_access;header;True;заголовок
+11_media_access;browser;True;браузер
+11_media_access;user agent;False;
+11_media_access;media type;True;медиатип | медиа тип | тип медиа
+11_media_access;resources;False;
+11_media_access;resolution;True;разрешение
+11_media_access;frame;True;кадр | фрейм
+11_media_access;frame rate;True;частота кадр
+12_video_capture;audio;False;
+12_video_capture;video;True;видео
+12_video_capture;stream;True;поток
+12_video_capture;requests;False;
+12_video_capture;rendering;True;рендеринг | отображение
+12_video_capture;frame;True;кадр
+12_video_capture;frames;True;кадр
+13_media_recording;audio;True;аудио | звук
+13_media_recording;video;True;видео
+13_media_recording;stream;True;поток
+13_media_recording;header;True;заголовок
+13_media_recording;browser;True;браузер
+14_server_events;network;True;сеть
+14_server_events;connection;True;соединение
+14_server_events;connections;True;соединение
+14_server_events;stream;True;поток
+14_server_events;server;True;сервер
+14_server_events;client;True;клиент
+14_server_events;browser;True;браузер
+15_service_worker;network;True;сеть | сетевой
+15_service_worker;connections;False;
+15_service_worker;channel;True;канал
+15_service_worker;server;True;сервер
+15_service_worker;client;True;клиент
+15_service_worker;proxy;True;прокси-сервер
+15_service_worker;request;True;запрос
+15_service_worker;requests;True;запрос
+15_service_worker;response;True;ответ
+15_service_worker;cache;True;кеш | кешировать
+15_service_worker;caching;False;
+15_service_worker;browser;True;браузер
+15_service_worker;resource;True;ресурс
+15_service_worker;resources;True;ресурс
+15_service_worker;performance;True;производительность
+15_service_worker;thread;True;поток
+16_using_service_workers;network;True;сеть | сетевой
+16_using_service_workers;server;True;сервер
+16_using_service_workers;client;True;клиент
+16_using_service_workers;proxy;False;
+16_using_service_workers;request;True;запрос
+16_using_service_workers;requests;True;запрос
+16_using_service_workers;response;True;ответ
+16_using_service_workers;header;True;заголовок
+16_using_service_workers;headers;True;заголовок
+16_using_service_workers;cache;True;кеш
+16_using_service_workers;caching;True;кеширование
+16_using_service_workers;browser;True;браузер
+16_using_service_workers;resource;True;ресурс
+16_using_service_workers;resources;True;ресурс
+16_using_service_workers;thread;True;поток
+17_web_workers;audio;True;звук
+17_web_workers;network;True;сеть | сетевой
+17_web_workers;connection;True;соединение | подключение
+17_web_workers;protocol;True;протокол
+17_web_workers;port;True;порт
+17_web_workers;server;True;сервер
+17_web_workers;proxy;True;прокси-сервер
+17_web_workers;request;True;запрос
+17_web_workers;requests;True;запрос
+17_web_workers;response;False;
+17_web_workers;header;False;
+17_web_workers;browser;True;браузер
+17_web_workers;resources;True;ресурс
+17_web_workers;performance;True;производительность
+17_web_workers;thread;True;поток
+17_web_workers;main thread;True;основной поток | главный поток
+17_web_workers;memory;False;
+18_rendering_path;frequency;True;частота
+18_rendering_path;server;True;сервер
+18_rendering_path;request;True;запрос
+18_rendering_path;requests;True;запрос
+18_rendering_path;response;True;ответ
+18_rendering_path;browser;True;браузер
+18_rendering_path;resources;True;ресурс
+18_rendering_path;performance;True;производительность
+18_rendering_path;rendering;True;отрисовка | рендеринг
+18_rendering_path;parsing;True;парсинга
+18_rendering_path;frame;True;кадр
+18_rendering_path;frames;True;кадр
+19_startup_performance;compression;True;сжатие
+19_startup_performance;port;False;
+19_startup_performance;server;False;
+19_startup_performance;browser;True;браузер
+19_startup_performance;resource;True;ресурс
+19_startup_performance;performance;False;
+19_startup_performance;rendering;True;рендеринг
+19_startup_performance;thread;True;поток
+19_startup_performance;main thread;True;основной поток | главный поток
+20_canvas_images;video;True;видео
+20_canvas_images;channel;False;
+20_canvas_images;server;True;сервер
+20_canvas_images;request;True;запрос
+20_canvas_images;browser;True;браузер
+20_canvas_images;resources;False;
+20_canvas_images;performance;False;
+20_canvas_images;frame;True;кадр
+20_canvas_images;frames;True;кадр

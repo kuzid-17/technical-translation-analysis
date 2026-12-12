@@ -1,0 +1,901 @@
+﻿document;mode;back_engine;system;term;found;variants
+01_webrtc_codecs;reference;;google;codec;True;кодек
+01_webrtc_codecs;reference;;google;codecs;True;кодек
+01_webrtc_codecs;reference;;google;bitrate;True;битрейт | скорость передача данные
+01_webrtc_codecs;reference;;google;bit rate;True;битрейт | скорость передача данные
+01_webrtc_codecs;reference;;google;sample rate;True;частота дискретизация
+01_webrtc_codecs;reference;;google;audio;True;аудио | звук
+01_webrtc_codecs;reference;;google;video;True;видео
+01_webrtc_codecs;reference;;google;compression;True;сжатие
+01_webrtc_codecs;reference;;google;bandwidth;True;полоса пропускание
+01_webrtc_codecs;reference;;google;network;True;сеть | сетевой
+01_webrtc_codecs;reference;;google;connection;True;соединение
+01_webrtc_codecs;reference;;google;connections;True;соединение
+01_webrtc_codecs;reference;;google;protocol;True;протокол
+01_webrtc_codecs;reference;;google;stream;True;поток
+01_webrtc_codecs;reference;;google;buffer;True;буфер
+01_webrtc_codecs;reference;;google;request;True;запрос
+01_webrtc_codecs;reference;;google;header;True;заголовок
+01_webrtc_codecs;reference;;google;browser;True;браузер
+01_webrtc_codecs;reference;;google;resolution;True;разрешение
+01_webrtc_codecs;reference;;google;frame;True;кадр
+01_webrtc_codecs;reference;;google;frame rate;True;частота кадр
+01_webrtc_codecs;reference;;yandex;codec;True;кодек
+01_webrtc_codecs;reference;;yandex;codecs;True;кодек
+01_webrtc_codecs;reference;;yandex;bitrate;True;скорость передача данные
+01_webrtc_codecs;reference;;yandex;bit rate;True;скорость передача данные
+01_webrtc_codecs;reference;;yandex;sample rate;True;частота дискретизация
+01_webrtc_codecs;reference;;yandex;audio;True;аудио | звук | звуковой
+01_webrtc_codecs;reference;;yandex;video;True;видео
+01_webrtc_codecs;reference;;yandex;compression;True;сжатие
+01_webrtc_codecs;reference;;yandex;bandwidth;True;пропускной способность | полоса пропускание
+01_webrtc_codecs;reference;;yandex;network;True;сеть | сетевой
+01_webrtc_codecs;reference;;yandex;connection;True;соединение | подключение
+01_webrtc_codecs;reference;;yandex;connections;True;соединение | подключение
+01_webrtc_codecs;reference;;yandex;protocol;True;протокол
+01_webrtc_codecs;reference;;yandex;stream;True;поток
+01_webrtc_codecs;reference;;yandex;buffer;True;буфер
+01_webrtc_codecs;reference;;yandex;request;True;запрос
+01_webrtc_codecs;reference;;yandex;header;True;заголовок
+01_webrtc_codecs;reference;;yandex;browser;True;браузер
+01_webrtc_codecs;reference;;yandex;resolution;True;разрешение
+01_webrtc_codecs;reference;;yandex;frame;True;кадр | фрейм
+01_webrtc_codecs;reference;;yandex;frame rate;True;частота кадр
+01_webrtc_codecs;reference;;reference;codec;True;кодек
+01_webrtc_codecs;reference;;reference;codecs;True;кодек
+01_webrtc_codecs;reference;;reference;bitrate;True;битрейт | скорость передача данные | битовый скорость
+01_webrtc_codecs;reference;;reference;bit rate;True;битрейт | скорость передача данные | битовый скорость
+01_webrtc_codecs;reference;;reference;sample rate;True;частота дискретизация
+01_webrtc_codecs;reference;;reference;audio;True;аудио | звук
+01_webrtc_codecs;reference;;reference;video;True;видео
+01_webrtc_codecs;reference;;reference;compression;True;сжатие
+01_webrtc_codecs;reference;;reference;bandwidth;True;пропускной способность
+01_webrtc_codecs;reference;;reference;network;True;сеть | сетевой
+01_webrtc_codecs;reference;;reference;connection;True;соединение
+01_webrtc_codecs;reference;;reference;connections;True;соединение
+01_webrtc_codecs;reference;;reference;protocol;True;протокол
+01_webrtc_codecs;reference;;reference;stream;True;поток
+01_webrtc_codecs;reference;;reference;buffer;True;буфер
+01_webrtc_codecs;reference;;reference;request;True;запрос
+01_webrtc_codecs;reference;;reference;header;True;заголовок
+01_webrtc_codecs;reference;;reference;browser;True;браузер
+01_webrtc_codecs;reference;;reference;resolution;True;разрешение
+01_webrtc_codecs;reference;;reference;frame;True;кадр
+01_webrtc_codecs;reference;;reference;frame rate;True;частота кадр
+02_webrtc_session;reference;;google;codecs;True;кодек
+02_webrtc_session;reference;;google;audio;True;аудио
+02_webrtc_session;reference;;google;video;True;видео
+02_webrtc_session;reference;;google;latency;True;задержка
+02_webrtc_session;reference;;google;network;True;сеть | сетевой
+02_webrtc_session;reference;;google;connection;True;соединение | подключение
+02_webrtc_session;reference;;google;protocol;True;протокол
+02_webrtc_session;reference;;google;protocols;True;протокол
+02_webrtc_session;reference;;google;session;True;сеанс
+02_webrtc_session;reference;;google;stream;True;поток
+02_webrtc_session;reference;;google;channel;True;канал
+02_webrtc_session;reference;;google;address;True;адрес
+02_webrtc_session;reference;;google;port;True;порт
+02_webrtc_session;reference;;google;server;True;сервер
+02_webrtc_session;reference;;google;response;True;ответ
+02_webrtc_session;reference;;google;browser;True;браузер
+02_webrtc_session;reference;;yandex;codecs;True;кодек
+02_webrtc_session;reference;;yandex;audio;True;аудио
+02_webrtc_session;reference;;yandex;video;True;видео
+02_webrtc_session;reference;;yandex;latency;True;задержка
+02_webrtc_session;reference;;yandex;network;True;сеть | сетевой
+02_webrtc_session;reference;;yandex;connection;True;соединение | подключение
+02_webrtc_session;reference;;yandex;protocol;True;протокол
+02_webrtc_session;reference;;yandex;protocols;True;протокол
+02_webrtc_session;reference;;yandex;session;True;сеанс
+02_webrtc_session;reference;;yandex;stream;True;поток
+02_webrtc_session;reference;;yandex;channel;True;канал
+02_webrtc_session;reference;;yandex;address;True;адрес
+02_webrtc_session;reference;;yandex;port;True;порт
+02_webrtc_session;reference;;yandex;server;True;сервер
+02_webrtc_session;reference;;yandex;response;True;ответ
+02_webrtc_session;reference;;yandex;browser;True;браузер
+02_webrtc_session;reference;;reference;codecs;True;кодек
+02_webrtc_session;reference;;reference;audio;True;аудио
+02_webrtc_session;reference;;reference;video;False;
+02_webrtc_session;reference;;reference;latency;False;
+02_webrtc_session;reference;;reference;network;True;сеть | сетевой
+02_webrtc_session;reference;;reference;connection;True;соединение
+02_webrtc_session;reference;;reference;protocol;True;протокол
+02_webrtc_session;reference;;reference;protocols;True;протокол
+02_webrtc_session;reference;;reference;session;True;сеанс | сессия
+02_webrtc_session;reference;;reference;stream;True;поток
+02_webrtc_session;reference;;reference;channel;True;канал
+02_webrtc_session;reference;;reference;address;True;адрес
+02_webrtc_session;reference;;reference;port;True;порт
+02_webrtc_session;reference;;reference;server;True;сервер
+02_webrtc_session;reference;;reference;response;True;ответ
+02_webrtc_session;reference;;reference;browser;True;браузер
+03_audio_visualization;reference;;google;frequency;True;частота
+03_audio_visualization;reference;;google;waveform;True;форма волна | форма сигнал
+03_audio_visualization;reference;;google;audio;True;звук | звуковой
+03_audio_visualization;reference;;google;buffer;True;буфер
+03_audio_visualization;reference;;google;frame;True;кадр
+03_audio_visualization;reference;;yandex;frequency;True;частота
+03_audio_visualization;reference;;yandex;waveform;True;форма сигнал
+03_audio_visualization;reference;;yandex;audio;True;звук
+03_audio_visualization;reference;;yandex;buffer;True;буфер
+03_audio_visualization;reference;;yandex;frame;True;кадр
+03_audio_visualization;reference;;reference;frequency;True;частота
+03_audio_visualization;reference;;reference;waveform;True;форма волна
+03_audio_visualization;reference;;reference;audio;True;звук | звуковой
+03_audio_visualization;reference;;reference;buffer;True;буфер
+03_audio_visualization;reference;;reference;frame;True;кадр
+04_http_overview;reference;;google;compression;True;сжатие
+04_http_overview;reference;;google;network;True;сеть | сетевой
+04_http_overview;reference;;google;connection;True;соединение
+04_http_overview;reference;;google;connections;True;соединение
+04_http_overview;reference;;google;protocol;True;протокол
+04_http_overview;reference;;google;protocols;True;протокол
+04_http_overview;reference;;google;session;True;сеанс
+04_http_overview;reference;;google;stream;True;поток
+04_http_overview;reference;;google;channel;True;канал
+04_http_overview;reference;;google;address;False;
+04_http_overview;reference;;google;port;False;
+04_http_overview;reference;;google;server;True;сервер
+04_http_overview;reference;;google;client;True;клиент
+04_http_overview;reference;;google;proxy;True;проксить | прокси-сервер
+04_http_overview;reference;;google;request;True;запрос
+04_http_overview;reference;;google;requests;True;запрос
+04_http_overview;reference;;google;response;True;ответ
+04_http_overview;reference;;google;header;True;заголовок
+04_http_overview;reference;;google;headers;True;заголовок
+04_http_overview;reference;;google;status code;True;код состояние
+04_http_overview;reference;;google;cache;True;кэш | кеш | кэшировать
+04_http_overview;reference;;google;caching;True;кэширование
+04_http_overview;reference;;google;browser;True;браузер
+04_http_overview;reference;;google;resource;True;ресурс
+04_http_overview;reference;;google;resources;True;ресурс
+04_http_overview;reference;;google;performance;True;производительность
+04_http_overview;reference;;google;authentication;True;аутентификация
+04_http_overview;reference;;google;frame;True;кадр | фрейм
+04_http_overview;reference;;google;frames;True;кадр | фрейм
+04_http_overview;reference;;yandex;compression;True;сжатие
+04_http_overview;reference;;yandex;network;True;сеть | сетевой
+04_http_overview;reference;;yandex;connection;True;соединение | подключение
+04_http_overview;reference;;yandex;connections;True;соединение | подключение
+04_http_overview;reference;;yandex;protocol;True;протокол
+04_http_overview;reference;;yandex;protocols;True;протокол
+04_http_overview;reference;;yandex;session;True;сеанс
+04_http_overview;reference;;yandex;stream;True;поток
+04_http_overview;reference;;yandex;channel;True;канал
+04_http_overview;reference;;yandex;address;False;
+04_http_overview;reference;;yandex;port;False;
+04_http_overview;reference;;yandex;server;True;сервер
+04_http_overview;reference;;yandex;client;True;клиент
+04_http_overview;reference;;yandex;proxy;True;проксить | прокси-сервер
+04_http_overview;reference;;yandex;request;True;запрос
+04_http_overview;reference;;yandex;requests;True;запрос
+04_http_overview;reference;;yandex;response;True;ответ
+04_http_overview;reference;;yandex;header;True;заголовок
+04_http_overview;reference;;yandex;headers;True;заголовок
+04_http_overview;reference;;yandex;status code;True;код состояние
+04_http_overview;reference;;yandex;cache;True;кэш | кэшировать
+04_http_overview;reference;;yandex;caching;True;кэширование
+04_http_overview;reference;;yandex;browser;True;браузер
+04_http_overview;reference;;yandex;resource;True;ресурс
+04_http_overview;reference;;yandex;resources;True;ресурс
+04_http_overview;reference;;yandex;performance;True;производительность
+04_http_overview;reference;;yandex;authentication;True;аутентификация
+04_http_overview;reference;;yandex;frame;True;фрейм
+04_http_overview;reference;;yandex;frames;True;фрейм
+04_http_overview;reference;;reference;compression;True;сжатие
+04_http_overview;reference;;reference;network;True;сеть | сетевой
+04_http_overview;reference;;reference;connection;True;соединение
+04_http_overview;reference;;reference;connections;True;соединение
+04_http_overview;reference;;reference;protocol;True;протокол
+04_http_overview;reference;;reference;protocols;True;протокол
+04_http_overview;reference;;reference;session;True;сессия
+04_http_overview;reference;;reference;stream;True;поток
+04_http_overview;reference;;reference;channel;True;канал
+04_http_overview;reference;;reference;address;False;
+04_http_overview;reference;;reference;port;False;
+04_http_overview;reference;;reference;server;True;сервер
+04_http_overview;reference;;reference;client;True;клиент
+04_http_overview;reference;;reference;proxy;True;проксить
+04_http_overview;reference;;reference;request;True;запрос
+04_http_overview;reference;;reference;requests;True;запрос
+04_http_overview;reference;;reference;response;True;ответ
+04_http_overview;reference;;reference;header;True;заголовок
+04_http_overview;reference;;reference;headers;True;заголовок
+04_http_overview;reference;;reference;status code;True;код состояние
+04_http_overview;reference;;reference;cache;True;кэш | кеш | кешировать
+04_http_overview;reference;;reference;caching;True;кеширование
+04_http_overview;reference;;reference;browser;True;браузер
+04_http_overview;reference;;reference;resource;True;ресурс
+04_http_overview;reference;;reference;resources;True;ресурс
+04_http_overview;reference;;reference;performance;True;производительность
+04_http_overview;reference;;reference;authentication;True;аутентификация
+04_http_overview;reference;;reference;frame;True;кадр
+04_http_overview;reference;;reference;frames;True;кадр
+05_http_connections;reference;;google;bandwidth;True;пропускной способность
+05_http_connections;reference;;google;latency;True;задержка
+05_http_connections;reference;;google;network;True;сеть
+05_http_connections;reference;;google;connection;True;соединение | подключение
+05_http_connections;reference;;google;connections;True;соединение | подключение
+05_http_connections;reference;;google;persistent connection;True;постоянный соединение
+05_http_connections;reference;;google;protocol;True;протокол
+05_http_connections;reference;;google;server;True;сервер
+05_http_connections;reference;;google;client;True;клиент
+05_http_connections;reference;;google;proxy;True;проксить | прокси-сервер
+05_http_connections;reference;;google;request;True;запрос
+05_http_connections;reference;;google;requests;True;запрос
+05_http_connections;reference;;google;response;True;ответ
+05_http_connections;reference;;google;header;True;заголовок
+05_http_connections;reference;;google;headers;True;заголовок
+05_http_connections;reference;;google;browser;True;браузер
+05_http_connections;reference;;google;resource;True;ресурс
+05_http_connections;reference;;google;resources;True;ресурс
+05_http_connections;reference;;google;performance;True;производительность
+05_http_connections;reference;;yandex;bandwidth;True;пропускной способность | полоса пропускание
+05_http_connections;reference;;yandex;latency;True;задержка | время ожидание
+05_http_connections;reference;;yandex;network;True;сеть
+05_http_connections;reference;;yandex;connection;True;соединение | подключение
+05_http_connections;reference;;yandex;connections;True;соединение | подключение
+05_http_connections;reference;;yandex;persistent connection;True;постоянный соединение
+05_http_connections;reference;;yandex;protocol;True;протокол
+05_http_connections;reference;;yandex;server;True;сервер
+05_http_connections;reference;;yandex;client;True;клиент
+05_http_connections;reference;;yandex;proxy;True;проксить | прокси-сервер
+05_http_connections;reference;;yandex;request;True;запрос
+05_http_connections;reference;;yandex;requests;True;запрос
+05_http_connections;reference;;yandex;response;True;ответ | отклик
+05_http_connections;reference;;yandex;header;True;заголовок
+05_http_connections;reference;;yandex;headers;True;заголовок
+05_http_connections;reference;;yandex;browser;True;браузер
+05_http_connections;reference;;yandex;resource;True;ресурс
+05_http_connections;reference;;yandex;resources;True;ресурс
+05_http_connections;reference;;yandex;performance;True;производительность
+05_http_connections;reference;;reference;bandwidth;True;пропускной способность
+05_http_connections;reference;;reference;latency;True;задержка | время ожидание
+05_http_connections;reference;;reference;network;True;сеть
+05_http_connections;reference;;reference;connection;True;соединение
+05_http_connections;reference;;reference;connections;True;соединение
+05_http_connections;reference;;reference;persistent connection;True;постоянный соединение
+05_http_connections;reference;;reference;protocol;True;протокол
+05_http_connections;reference;;reference;server;True;сервер
+05_http_connections;reference;;reference;client;True;клиент
+05_http_connections;reference;;reference;proxy;True;проксить
+05_http_connections;reference;;reference;request;True;запрос
+05_http_connections;reference;;reference;requests;True;запрос
+05_http_connections;reference;;reference;response;True;ответ
+05_http_connections;reference;;reference;header;True;заголовок
+05_http_connections;reference;;reference;headers;True;заголовок
+05_http_connections;reference;;reference;browser;True;браузер
+05_http_connections;reference;;reference;resource;True;ресурс
+05_http_connections;reference;;reference;resources;True;ресурс
+05_http_connections;reference;;reference;performance;True;производительность
+06_mime_types;reference;;google;codec;True;кодек
+06_mime_types;reference;;google;codecs;True;кодек
+06_mime_types;reference;;google;audio;True;аудио | звук
+06_mime_types;reference;;google;video;True;видео
+06_mime_types;reference;;google;compression;True;сжатие
+06_mime_types;reference;;google;network;False;
+06_mime_types;reference;;google;server;True;сервер
+06_mime_types;reference;;google;response;True;ответ
+06_mime_types;reference;;google;header;True;заголовок
+06_mime_types;reference;;google;headers;True;заголовок
+06_mime_types;reference;;google;status code;True;код состояние
+06_mime_types;reference;;google;caching;True;кэширование
+06_mime_types;reference;;google;browser;True;браузер
+06_mime_types;reference;;google;user agent;True;пользовательский агент
+06_mime_types;reference;;google;media type;True;тип данные | тип носитель
+06_mime_types;reference;;google;resource;True;ресурс
+06_mime_types;reference;;google;resources;True;ресурс
+06_mime_types;reference;;google;parsing;True;синтаксический анализ
+06_mime_types;reference;;yandex;codec;True;кодек
+06_mime_types;reference;;yandex;codecs;True;кодек
+06_mime_types;reference;;yandex;audio;True;аудио | звук
+06_mime_types;reference;;yandex;video;True;видео
+06_mime_types;reference;;yandex;compression;True;сжатие
+06_mime_types;reference;;yandex;network;True;сетевой
+06_mime_types;reference;;yandex;server;True;сервер
+06_mime_types;reference;;yandex;response;True;ответ
+06_mime_types;reference;;yandex;header;True;заголовок
+06_mime_types;reference;;yandex;headers;True;заголовок
+06_mime_types;reference;;yandex;status code;True;код состояние
+06_mime_types;reference;;yandex;caching;True;кэширование
+06_mime_types;reference;;yandex;browser;True;браузер
+06_mime_types;reference;;yandex;user agent;True;пользовательский агент
+06_mime_types;reference;;yandex;media type;True;тип данные | тип носитель
+06_mime_types;reference;;yandex;resource;True;ресурс
+06_mime_types;reference;;yandex;resources;True;ресурс
+06_mime_types;reference;;yandex;parsing;True;синтаксический анализ
+06_mime_types;reference;;reference;codec;True;кодек
+06_mime_types;reference;;reference;codecs;True;кодек
+06_mime_types;reference;;reference;audio;True;аудио
+06_mime_types;reference;;reference;video;True;видео
+06_mime_types;reference;;reference;compression;True;сжатие
+06_mime_types;reference;;reference;network;False;
+06_mime_types;reference;;reference;server;True;сервер
+06_mime_types;reference;;reference;response;True;ответ
+06_mime_types;reference;;reference;header;True;заголовок
+06_mime_types;reference;;reference;headers;True;заголовок
+06_mime_types;reference;;reference;status code;True;код состояние
+06_mime_types;reference;;reference;caching;False;
+06_mime_types;reference;;reference;browser;True;браузер
+06_mime_types;reference;;reference;user agent;True;пользовательский агент
+06_mime_types;reference;;reference;media type;True;тип данные | медиа тип
+06_mime_types;reference;;reference;resource;True;ресурс
+06_mime_types;reference;;reference;resources;True;ресурс
+06_mime_types;reference;;reference;parsing;True;синтаксический анализ
+07_http_redirects;reference;;google;address;True;адрес
+07_http_redirects;reference;;google;server;True;сервер
+07_http_redirects;reference;;google;request;True;запрос
+07_http_redirects;reference;;google;requests;True;запрос
+07_http_redirects;reference;;google;response;True;ответ
+07_http_redirects;reference;;google;header;True;заголовок
+07_http_redirects;reference;;google;status code;True;код состояние
+07_http_redirects;reference;;google;redirection;True;перенаправление | редирект
+07_http_redirects;reference;;google;redirect;True;перенаправление | редирект | перенаправлять | перенаправить
+07_http_redirects;reference;;google;cache;True;кеш | кэшировать
+07_http_redirects;reference;;google;browser;True;браузер
+07_http_redirects;reference;;google;resource;True;ресурс
+07_http_redirects;reference;;google;resources;True;ресурс
+07_http_redirects;reference;;google;performance;True;производительность
+07_http_redirects;reference;;yandex;address;True;адрес
+07_http_redirects;reference;;yandex;server;True;сервер
+07_http_redirects;reference;;yandex;request;True;запрос
+07_http_redirects;reference;;yandex;requests;True;запрос
+07_http_redirects;reference;;yandex;response;True;ответ
+07_http_redirects;reference;;yandex;header;True;заголовок
+07_http_redirects;reference;;yandex;status code;True;код состояние
+07_http_redirects;reference;;yandex;redirection;True;перенаправление | редирект | переадресация
+07_http_redirects;reference;;yandex;redirect;True;перенаправление | редирект | перенаправлять | перенаправить
+07_http_redirects;reference;;yandex;cache;True;кэш | кэшировать
+07_http_redirects;reference;;yandex;browser;True;браузер
+07_http_redirects;reference;;yandex;resource;True;ресурс
+07_http_redirects;reference;;yandex;resources;True;ресурс
+07_http_redirects;reference;;yandex;performance;True;производительность
+07_http_redirects;reference;;reference;address;True;адрес
+07_http_redirects;reference;;reference;server;True;сервер
+07_http_redirects;reference;;reference;request;True;запрос
+07_http_redirects;reference;;reference;requests;True;запрос
+07_http_redirects;reference;;reference;response;True;ответ
+07_http_redirects;reference;;reference;header;False;
+07_http_redirects;reference;;reference;status code;True;код статус | код ответ
+07_http_redirects;reference;;reference;redirection;True;перенаправление | переадресация
+07_http_redirects;reference;;reference;redirect;True;перенаправление | перенаправлять | перенаправить
+07_http_redirects;reference;;reference;cache;True;кеш
+07_http_redirects;reference;;reference;browser;True;браузер
+07_http_redirects;reference;;reference;resource;True;ресурс
+07_http_redirects;reference;;reference;resources;True;ресурс
+07_http_redirects;reference;;reference;performance;True;производительность
+08_latency;reference;;google;bandwidth;True;пропускной способность
+08_latency;reference;;google;packet;True;пакет
+08_latency;reference;;google;latency;True;задержка
+08_latency;reference;;google;network;True;сеть | сетевой
+08_latency;reference;;google;connection;True;соединение | подключение
+08_latency;reference;;google;connections;True;соединение | подключение
+08_latency;reference;;google;server;True;сервер
+08_latency;reference;;google;request;True;запрос
+08_latency;reference;;google;requests;True;запрос
+08_latency;reference;;google;response;True;ответ
+08_latency;reference;;google;browser;True;браузер
+08_latency;reference;;google;resource;True;ресурс
+08_latency;reference;;google;resources;True;ресурс
+08_latency;reference;;google;performance;True;производительность
+08_latency;reference;;google;memory;True;память
+08_latency;reference;;google;resolution;True;разрешение
+08_latency;reference;;yandex;bandwidth;True;пропускной способность
+08_latency;reference;;yandex;packet;True;пакет
+08_latency;reference;;yandex;latency;True;задержка
+08_latency;reference;;yandex;network;True;сеть | сетевой
+08_latency;reference;;yandex;connection;True;соединение | подключение
+08_latency;reference;;yandex;connections;True;соединение | подключение
+08_latency;reference;;yandex;server;True;сервер
+08_latency;reference;;yandex;request;True;запрос
+08_latency;reference;;yandex;requests;True;запрос
+08_latency;reference;;yandex;response;True;ответ
+08_latency;reference;;yandex;browser;True;браузер
+08_latency;reference;;yandex;resource;True;ресурс
+08_latency;reference;;yandex;resources;True;ресурс
+08_latency;reference;;yandex;performance;True;производительность
+08_latency;reference;;yandex;memory;True;память
+08_latency;reference;;yandex;resolution;True;разрешение
+08_latency;reference;;reference;bandwidth;False;
+08_latency;reference;;reference;packet;True;пакет
+08_latency;reference;;reference;latency;True;задержка | время ожидание
+08_latency;reference;;reference;network;True;сеть
+08_latency;reference;;reference;connection;True;соединение
+08_latency;reference;;reference;connections;True;соединение
+08_latency;reference;;reference;server;True;сервер
+08_latency;reference;;reference;request;True;запрос
+08_latency;reference;;reference;requests;True;запрос
+08_latency;reference;;reference;response;True;ответ
+08_latency;reference;;reference;browser;True;браузер
+08_latency;reference;;reference;resource;True;ресурс
+08_latency;reference;;reference;resources;True;ресурс
+08_latency;reference;;reference;performance;True;производительность
+08_latency;reference;;reference;memory;False;
+08_latency;reference;;reference;resolution;False;
+09_browser_networking;reference;;google;video;False;
+09_browser_networking;reference;;google;bandwidth;True;пропускной способность
+09_browser_networking;reference;;google;packet;True;пакет
+09_browser_networking;reference;;google;packets;True;пакет
+09_browser_networking;reference;;google;latency;True;задержка
+09_browser_networking;reference;;google;network;True;сеть | сетевой
+09_browser_networking;reference;;google;connection;True;соединение
+09_browser_networking;reference;;google;connections;True;соединение
+09_browser_networking;reference;;google;session;True;сеанс
+09_browser_networking;reference;;google;buffer;True;буфер
+09_browser_networking;reference;;google;address;False;
+09_browser_networking;reference;;google;server;True;сервер
+09_browser_networking;reference;;google;client;True;клиент
+09_browser_networking;reference;;google;request;True;запрос
+09_browser_networking;reference;;google;requests;True;запрос
+09_browser_networking;reference;;google;response;True;ответ
+09_browser_networking;reference;;google;headers;True;заголовок
+09_browser_networking;reference;;google;cache;True;кэш | кэшировать
+09_browser_networking;reference;;google;browser;True;браузер
+09_browser_networking;reference;;google;user agent;True;пользовательский агент
+09_browser_networking;reference;;google;resource;True;ресурс
+09_browser_networking;reference;;google;resources;True;ресурс
+09_browser_networking;reference;;google;performance;True;производительность
+09_browser_networking;reference;;google;rendering;True;отрисовка | рендеринг
+09_browser_networking;reference;;google;parsing;True;синтаксический анализ
+09_browser_networking;reference;;google;thread;True;поток
+09_browser_networking;reference;;google;main thread;True;основной поток
+09_browser_networking;reference;;google;memory;True;память
+09_browser_networking;reference;;google;resolution;True;разрешение
+09_browser_networking;reference;;yandex;video;False;
+09_browser_networking;reference;;yandex;bandwidth;True;пропускной способность
+09_browser_networking;reference;;yandex;packet;True;пакет
+09_browser_networking;reference;;yandex;packets;True;пакет
+09_browser_networking;reference;;yandex;latency;True;задержка
+09_browser_networking;reference;;yandex;network;True;сеть | сетевой
+09_browser_networking;reference;;yandex;connection;True;соединение | подключение
+09_browser_networking;reference;;yandex;connections;True;соединение | подключение
+09_browser_networking;reference;;yandex;session;True;сеанс
+09_browser_networking;reference;;yandex;buffer;True;буфер
+09_browser_networking;reference;;yandex;address;False;
+09_browser_networking;reference;;yandex;server;True;сервер
+09_browser_networking;reference;;yandex;client;True;клиент
+09_browser_networking;reference;;yandex;request;True;запрос
+09_browser_networking;reference;;yandex;requests;True;запрос
+09_browser_networking;reference;;yandex;response;True;ответ
+09_browser_networking;reference;;yandex;headers;True;заголовок
+09_browser_networking;reference;;yandex;cache;True;кэш | кэшировать
+09_browser_networking;reference;;yandex;browser;True;браузер
+09_browser_networking;reference;;yandex;user agent;True;пользовательский агент | агент пользователь
+09_browser_networking;reference;;yandex;resource;True;ресурс
+09_browser_networking;reference;;yandex;resources;True;ресурс
+09_browser_networking;reference;;yandex;performance;True;производительность
+09_browser_networking;reference;;yandex;rendering;True;рендеринг | визуализация | отображение
+09_browser_networking;reference;;yandex;parsing;True;синтаксический анализ
+09_browser_networking;reference;;yandex;thread;True;поток
+09_browser_networking;reference;;yandex;main thread;True;основной поток | главный поток
+09_browser_networking;reference;;yandex;memory;True;память
+09_browser_networking;reference;;yandex;resolution;True;разрешение
+09_browser_networking;reference;;reference;video;False;
+09_browser_networking;reference;;reference;bandwidth;False;
+09_browser_networking;reference;;reference;packet;True;пакет
+09_browser_networking;reference;;reference;packets;True;пакет
+09_browser_networking;reference;;reference;latency;True;задержка
+09_browser_networking;reference;;reference;network;True;сеть | сетевой
+09_browser_networking;reference;;reference;connection;True;соединение
+09_browser_networking;reference;;reference;connections;True;соединение
+09_browser_networking;reference;;reference;session;False;
+09_browser_networking;reference;;reference;buffer;False;
+09_browser_networking;reference;;reference;address;True;адрес
+09_browser_networking;reference;;reference;server;True;сервер
+09_browser_networking;reference;;reference;client;False;
+09_browser_networking;reference;;reference;request;True;запрос
+09_browser_networking;reference;;reference;requests;True;запрос
+09_browser_networking;reference;;reference;response;True;ответ
+09_browser_networking;reference;;reference;headers;True;заголовок
+09_browser_networking;reference;;reference;cache;True;кеш
+09_browser_networking;reference;;reference;browser;True;браузер
+09_browser_networking;reference;;reference;user agent;True;пользовательский агент
+09_browser_networking;reference;;reference;resource;True;ресурс
+09_browser_networking;reference;;reference;resources;True;ресурс
+09_browser_networking;reference;;reference;performance;True;производительность
+09_browser_networking;reference;;reference;rendering;True;отрисовка | рендеринг
+09_browser_networking;reference;;reference;parsing;True;парсинга
+09_browser_networking;reference;;reference;thread;True;поток
+09_browser_networking;reference;;reference;main thread;True;основной поток
+09_browser_networking;reference;;reference;memory;True;память
+09_browser_networking;reference;;reference;resolution;True;разрешение
+10_performance;reference;;google;video;False;
+10_performance;reference;;google;bandwidth;True;пропускной способность
+10_performance;reference;;google;network;True;сеть | сетевой
+10_performance;reference;;google;buffer;True;буфер
+10_performance;reference;;google;server;True;сервер
+10_performance;reference;;google;proxy;False;
+10_performance;reference;;google;request;True;запрос
+10_performance;reference;;google;requests;True;запрос
+10_performance;reference;;google;response;True;ответ | отклик
+10_performance;reference;;google;caching;False;
+10_performance;reference;;google;browser;True;браузер
+10_performance;reference;;google;resource;True;ресурс
+10_performance;reference;;google;resources;True;ресурс
+10_performance;reference;;google;performance;True;производительность
+10_performance;reference;;google;rendering;True;отрисовка | рендеринг | визуализация | отображение
+10_performance;reference;;google;parsing;False;
+10_performance;reference;;google;memory;True;память
+10_performance;reference;;google;frame;True;кадр
+10_performance;reference;;google;frames;True;кадр
+10_performance;reference;;google;frame rate;True;частота кадр
+10_performance;reference;;yandex;video;False;
+10_performance;reference;;yandex;bandwidth;True;пропускной способность | полоса пропускание
+10_performance;reference;;yandex;network;True;сеть | сетевой
+10_performance;reference;;yandex;buffer;True;буфер
+10_performance;reference;;yandex;server;True;сервер
+10_performance;reference;;yandex;proxy;False;
+10_performance;reference;;yandex;request;True;запрос
+10_performance;reference;;yandex;requests;True;запрос
+10_performance;reference;;yandex;response;True;ответ
+10_performance;reference;;yandex;caching;True;кэширование
+10_performance;reference;;yandex;browser;True;браузер
+10_performance;reference;;yandex;resource;True;ресурс
+10_performance;reference;;yandex;resources;True;ресурс
+10_performance;reference;;yandex;performance;True;производительность | быстродействие
+10_performance;reference;;yandex;rendering;True;рендеринг | отображение
+10_performance;reference;;yandex;parsing;False;
+10_performance;reference;;yandex;memory;True;память
+10_performance;reference;;yandex;frame;True;кадр | фрейм
+10_performance;reference;;yandex;frames;True;кадр | фрейм
+10_performance;reference;;yandex;frame rate;True;частота кадр
+10_performance;reference;;reference;video;True;видео
+10_performance;reference;;reference;bandwidth;False;
+10_performance;reference;;reference;network;True;сеть | сетевой
+10_performance;reference;;reference;buffer;True;буфер
+10_performance;reference;;reference;server;True;сервер
+10_performance;reference;;reference;proxy;False;
+10_performance;reference;;reference;request;True;запрос
+10_performance;reference;;reference;requests;True;запрос
+10_performance;reference;;reference;response;True;ответ
+10_performance;reference;;reference;caching;True;кеширование
+10_performance;reference;;reference;browser;True;браузер
+10_performance;reference;;reference;resource;True;ресурс
+10_performance;reference;;reference;resources;True;ресурс
+10_performance;reference;;reference;performance;True;производительность
+10_performance;reference;;reference;rendering;True;отрисовка | рендеринг | отображение
+10_performance;reference;;reference;parsing;False;
+10_performance;reference;;reference;memory;True;память
+10_performance;reference;;reference;frame;True;кадр
+10_performance;reference;;reference;frames;True;кадр
+10_performance;reference;;reference;frame rate;True;частота кадр
+11_media_access;reference;;google;audio;True;аудио | звук | звуковой
+11_media_access;reference;;google;video;True;видео
+11_media_access;reference;;google;bandwidth;True;пропускной способность
+11_media_access;reference;;google;session;True;сеанс
+11_media_access;reference;;google;stream;True;поток
+11_media_access;reference;;google;address;False;
+11_media_access;reference;;google;request;True;запрос
+11_media_access;reference;;google;requests;True;запрос
+11_media_access;reference;;google;header;False;
+11_media_access;reference;;google;browser;True;браузер
+11_media_access;reference;;google;user agent;True;пользовательский агент
+11_media_access;reference;;google;media type;True;тип носитель
+11_media_access;reference;;google;resources;False;
+11_media_access;reference;;google;resolution;True;разрешение
+11_media_access;reference;;google;frame;True;кадр
+11_media_access;reference;;google;frame rate;True;частота кадр
+11_media_access;reference;;yandex;audio;True;аудио | звук | звуковой
+11_media_access;reference;;yandex;video;True;видео | видеосигнал
+11_media_access;reference;;yandex;bandwidth;True;полоса пропускание
+11_media_access;reference;;yandex;session;True;сеанс
+11_media_access;reference;;yandex;stream;True;поток
+11_media_access;reference;;yandex;address;False;
+11_media_access;reference;;yandex;request;True;запрос
+11_media_access;reference;;yandex;requests;True;запрос
+11_media_access;reference;;yandex;header;False;
+11_media_access;reference;;yandex;browser;True;браузер
+11_media_access;reference;;yandex;user agent;True;пользовательский агент | агент пользователь
+11_media_access;reference;;yandex;media type;True;тип носитель
+11_media_access;reference;;yandex;resources;False;
+11_media_access;reference;;yandex;resolution;True;разрешение
+11_media_access;reference;;yandex;frame;True;кадр | фрейм
+11_media_access;reference;;yandex;frame rate;True;частота кадр
+11_media_access;reference;;reference;audio;True;звук
+11_media_access;reference;;reference;video;False;
+11_media_access;reference;;reference;bandwidth;True;полоса пропускание
+11_media_access;reference;;reference;session;True;сессия
+11_media_access;reference;;reference;stream;True;поток
+11_media_access;reference;;reference;address;True;адрес
+11_media_access;reference;;reference;request;True;запрос
+11_media_access;reference;;reference;requests;True;запрос
+11_media_access;reference;;reference;header;True;заголовок
+11_media_access;reference;;reference;browser;True;браузер
+11_media_access;reference;;reference;user agent;False;
+11_media_access;reference;;reference;media type;True;медиатип | медиа тип | тип медиа
+11_media_access;reference;;reference;resources;False;
+11_media_access;reference;;reference;resolution;True;разрешение
+11_media_access;reference;;reference;frame;True;кадр | фрейм
+11_media_access;reference;;reference;frame rate;True;частота кадр
+12_video_capture;reference;;google;audio;True;звук
+12_video_capture;reference;;google;video;True;видео
+12_video_capture;reference;;google;stream;True;поток
+12_video_capture;reference;;google;requests;False;
+12_video_capture;reference;;google;rendering;True;рендеринг | отображение
+12_video_capture;reference;;google;frame;True;кадр
+12_video_capture;reference;;google;frames;True;кадр
+12_video_capture;reference;;yandex;audio;True;звук
+12_video_capture;reference;;yandex;video;True;видео | видеосигнал
+12_video_capture;reference;;yandex;stream;True;поток
+12_video_capture;reference;;yandex;requests;False;
+12_video_capture;reference;;yandex;rendering;True;рендеринг
+12_video_capture;reference;;yandex;frame;True;кадр
+12_video_capture;reference;;yandex;frames;True;кадр
+12_video_capture;reference;;reference;audio;False;
+12_video_capture;reference;;reference;video;True;видео
+12_video_capture;reference;;reference;stream;True;поток
+12_video_capture;reference;;reference;requests;False;
+12_video_capture;reference;;reference;rendering;True;рендеринг | отображение
+12_video_capture;reference;;reference;frame;True;кадр
+12_video_capture;reference;;reference;frames;True;кадр
+13_media_recording;reference;;google;audio;True;аудио | звук | звуковой
+13_media_recording;reference;;google;video;True;видео
+13_media_recording;reference;;google;stream;True;поток
+13_media_recording;reference;;google;header;True;заголовок
+13_media_recording;reference;;google;browser;True;браузер
+13_media_recording;reference;;yandex;audio;True;аудио | звук | звуковой
+13_media_recording;reference;;yandex;video;True;видео
+13_media_recording;reference;;yandex;stream;True;поток
+13_media_recording;reference;;yandex;header;True;заголовок
+13_media_recording;reference;;yandex;browser;True;браузер
+13_media_recording;reference;;reference;audio;True;аудио | звук
+13_media_recording;reference;;reference;video;True;видео
+13_media_recording;reference;;reference;stream;True;поток
+13_media_recording;reference;;reference;header;True;заголовок
+13_media_recording;reference;;reference;browser;True;браузер
+14_server_events;reference;;google;network;True;сеть
+14_server_events;reference;;google;connection;True;соединение | подключение
+14_server_events;reference;;google;connections;True;соединение | подключение
+14_server_events;reference;;google;stream;True;поток
+14_server_events;reference;;google;server;True;сервер
+14_server_events;reference;;google;client;True;клиент
+14_server_events;reference;;google;browser;True;браузер
+14_server_events;reference;;yandex;network;True;сеть
+14_server_events;reference;;yandex;connection;True;соединение | подключение
+14_server_events;reference;;yandex;connections;True;соединение | подключение
+14_server_events;reference;;yandex;stream;True;поток
+14_server_events;reference;;yandex;server;True;сервер
+14_server_events;reference;;yandex;client;True;клиент
+14_server_events;reference;;yandex;browser;True;браузер
+14_server_events;reference;;reference;network;True;сеть
+14_server_events;reference;;reference;connection;True;соединение
+14_server_events;reference;;reference;connections;True;соединение
+14_server_events;reference;;reference;stream;True;поток
+14_server_events;reference;;reference;server;True;сервер
+14_server_events;reference;;reference;client;True;клиент
+14_server_events;reference;;reference;browser;True;браузер
+15_service_worker;reference;;google;network;True;сеть | сетевой
+15_service_worker;reference;;google;connections;False;
+15_service_worker;reference;;google;channel;True;канал
+15_service_worker;reference;;google;server;True;сервер
+15_service_worker;reference;;google;client;True;клиент
+15_service_worker;reference;;google;proxy;True;прокси-сервер
+15_service_worker;reference;;google;request;True;запрос
+15_service_worker;reference;;google;requests;True;запрос
+15_service_worker;reference;;google;response;True;ответ
+15_service_worker;reference;;google;cache;True;кэш | кеш | кэшировать
+15_service_worker;reference;;google;caching;False;
+15_service_worker;reference;;google;browser;True;браузер
+15_service_worker;reference;;google;resource;True;ресурс
+15_service_worker;reference;;google;resources;True;ресурс
+15_service_worker;reference;;google;performance;True;производительность
+15_service_worker;reference;;google;thread;True;поток
+15_service_worker;reference;;yandex;network;True;сеть | сетевой
+15_service_worker;reference;;yandex;connections;False;
+15_service_worker;reference;;yandex;channel;True;канал
+15_service_worker;reference;;yandex;server;True;сервер
+15_service_worker;reference;;yandex;client;True;клиент
+15_service_worker;reference;;yandex;proxy;True;прокси-сервер
+15_service_worker;reference;;yandex;request;True;запрос
+15_service_worker;reference;;yandex;requests;True;запрос
+15_service_worker;reference;;yandex;response;True;ответ
+15_service_worker;reference;;yandex;cache;True;кэш | кэшировать
+15_service_worker;reference;;yandex;caching;False;
+15_service_worker;reference;;yandex;browser;True;браузер
+15_service_worker;reference;;yandex;resource;True;ресурс
+15_service_worker;reference;;yandex;resources;True;ресурс
+15_service_worker;reference;;yandex;performance;True;производительность
+15_service_worker;reference;;yandex;thread;True;поток
+15_service_worker;reference;;reference;network;True;сеть | сетевой
+15_service_worker;reference;;reference;connections;False;
+15_service_worker;reference;;reference;channel;True;канал
+15_service_worker;reference;;reference;server;True;сервер
+15_service_worker;reference;;reference;client;True;клиент
+15_service_worker;reference;;reference;proxy;True;прокси-сервер
+15_service_worker;reference;;reference;request;True;запрос
+15_service_worker;reference;;reference;requests;True;запрос
+15_service_worker;reference;;reference;response;True;ответ
+15_service_worker;reference;;reference;cache;True;кеш | кешировать
+15_service_worker;reference;;reference;caching;False;
+15_service_worker;reference;;reference;browser;True;браузер
+15_service_worker;reference;;reference;resource;True;ресурс
+15_service_worker;reference;;reference;resources;True;ресурс
+15_service_worker;reference;;reference;performance;True;производительность
+15_service_worker;reference;;reference;thread;True;поток
+16_using_service_workers;reference;;google;network;True;сеть | сетевой
+16_using_service_workers;reference;;google;server;True;сервер
+16_using_service_workers;reference;;google;client;True;клиент
+16_using_service_workers;reference;;google;proxy;True;прокси-сервер
+16_using_service_workers;reference;;google;request;True;запрос
+16_using_service_workers;reference;;google;requests;True;запрос
+16_using_service_workers;reference;;google;response;True;ответ
+16_using_service_workers;reference;;google;header;True;заголовок
+16_using_service_workers;reference;;google;headers;True;заголовок
+16_using_service_workers;reference;;google;cache;True;кэш | кеш | кэшировать
+16_using_service_workers;reference;;google;caching;True;кэширование
+16_using_service_workers;reference;;google;browser;True;браузер
+16_using_service_workers;reference;;google;resource;True;ресурс
+16_using_service_workers;reference;;google;resources;True;ресурс
+16_using_service_workers;reference;;google;thread;True;поток
+16_using_service_workers;reference;;yandex;network;True;сеть | сетевой
+16_using_service_workers;reference;;yandex;server;True;сервер
+16_using_service_workers;reference;;yandex;client;True;клиент
+16_using_service_workers;reference;;yandex;proxy;True;прокси-сервер
+16_using_service_workers;reference;;yandex;request;True;запрос
+16_using_service_workers;reference;;yandex;requests;True;запрос
+16_using_service_workers;reference;;yandex;response;True;ответ
+16_using_service_workers;reference;;yandex;header;True;заголовок
+16_using_service_workers;reference;;yandex;headers;True;заголовок
+16_using_service_workers;reference;;yandex;cache;True;кэш | кэшировать
+16_using_service_workers;reference;;yandex;caching;True;кэширование
+16_using_service_workers;reference;;yandex;browser;True;браузер
+16_using_service_workers;reference;;yandex;resource;True;ресурс
+16_using_service_workers;reference;;yandex;resources;True;ресурс
+16_using_service_workers;reference;;yandex;thread;True;поток
+16_using_service_workers;reference;;reference;network;True;сеть | сетевой
+16_using_service_workers;reference;;reference;server;True;сервер
+16_using_service_workers;reference;;reference;client;True;клиент
+16_using_service_workers;reference;;reference;proxy;False;
+16_using_service_workers;reference;;reference;request;True;запрос
+16_using_service_workers;reference;;reference;requests;True;запрос
+16_using_service_workers;reference;;reference;response;True;ответ
+16_using_service_workers;reference;;reference;header;True;заголовок
+16_using_service_workers;reference;;reference;headers;True;заголовок
+16_using_service_workers;reference;;reference;cache;True;кеш
+16_using_service_workers;reference;;reference;caching;True;кеширование
+16_using_service_workers;reference;;reference;browser;True;браузер
+16_using_service_workers;reference;;reference;resource;True;ресурс
+16_using_service_workers;reference;;reference;resources;True;ресурс
+16_using_service_workers;reference;;reference;thread;True;поток
+17_web_workers;reference;;google;audio;True;звук
+17_web_workers;reference;;google;network;True;сеть | сетевой
+17_web_workers;reference;;google;connection;True;соединение
+17_web_workers;reference;;google;protocol;True;протокол
+17_web_workers;reference;;google;port;True;порт
+17_web_workers;reference;;google;server;True;сервер
+17_web_workers;reference;;google;proxy;True;прокси-сервер
+17_web_workers;reference;;google;request;True;запрос
+17_web_workers;reference;;google;requests;True;запрос
+17_web_workers;reference;;google;response;True;ответ
+17_web_workers;reference;;google;header;True;заголовок
+17_web_workers;reference;;google;browser;True;браузер
+17_web_workers;reference;;google;resources;True;ресурс
+17_web_workers;reference;;google;performance;True;производительность
+17_web_workers;reference;;google;thread;True;поток
+17_web_workers;reference;;google;main thread;True;основной поток
+17_web_workers;reference;;google;memory;True;память
+17_web_workers;reference;;yandex;audio;True;звук
+17_web_workers;reference;;yandex;network;True;сеть | сетевой
+17_web_workers;reference;;yandex;connection;True;соединение | подключение
+17_web_workers;reference;;yandex;protocol;True;протокол
+17_web_workers;reference;;yandex;port;True;порт
+17_web_workers;reference;;yandex;server;True;сервер
+17_web_workers;reference;;yandex;proxy;True;прокси-сервер
+17_web_workers;reference;;yandex;request;True;запрос
+17_web_workers;reference;;yandex;requests;True;запрос
+17_web_workers;reference;;yandex;response;True;ответ
+17_web_workers;reference;;yandex;header;True;заголовок
+17_web_workers;reference;;yandex;browser;True;браузер
+17_web_workers;reference;;yandex;resources;True;ресурс
+17_web_workers;reference;;yandex;performance;True;производительность
+17_web_workers;reference;;yandex;thread;True;поток
+17_web_workers;reference;;yandex;main thread;True;основной поток | главный поток
+17_web_workers;reference;;yandex;memory;True;память
+17_web_workers;reference;;reference;audio;True;звук
+17_web_workers;reference;;reference;network;True;сеть | сетевой
+17_web_workers;reference;;reference;connection;True;соединение | подключение
+17_web_workers;reference;;reference;protocol;True;протокол
+17_web_workers;reference;;reference;port;True;порт
+17_web_workers;reference;;reference;server;True;сервер
+17_web_workers;reference;;reference;proxy;True;прокси-сервер
+17_web_workers;reference;;reference;request;True;запрос
+17_web_workers;reference;;reference;requests;True;запрос
+17_web_workers;reference;;reference;response;False;
+17_web_workers;reference;;reference;header;False;
+17_web_workers;reference;;reference;browser;True;браузер
+17_web_workers;reference;;reference;resources;True;ресурс
+17_web_workers;reference;;reference;performance;True;производительность
+17_web_workers;reference;;reference;thread;True;поток
+17_web_workers;reference;;reference;main thread;True;основной поток | главный поток
+17_web_workers;reference;;reference;memory;False;
+18_rendering_path;reference;;google;frequency;True;частота
+18_rendering_path;reference;;google;server;True;сервер
+18_rendering_path;reference;;google;request;True;запрос
+18_rendering_path;reference;;google;requests;True;запрос
+18_rendering_path;reference;;google;response;True;ответ
+18_rendering_path;reference;;google;browser;True;браузер
+18_rendering_path;reference;;google;resources;True;ресурс
+18_rendering_path;reference;;google;performance;True;производительность
+18_rendering_path;reference;;google;rendering;True;отрисовка | рендеринг | отображение
+18_rendering_path;reference;;google;parsing;False;
+18_rendering_path;reference;;google;frame;True;кадр
+18_rendering_path;reference;;google;frames;True;кадр
+18_rendering_path;reference;;yandex;frequency;True;частота
+18_rendering_path;reference;;yandex;server;True;сервер
+18_rendering_path;reference;;yandex;request;True;запрос
+18_rendering_path;reference;;yandex;requests;True;запрос
+18_rendering_path;reference;;yandex;response;True;ответ
+18_rendering_path;reference;;yandex;browser;True;браузер
+18_rendering_path;reference;;yandex;resources;True;ресурс
+18_rendering_path;reference;;yandex;performance;True;производительность
+18_rendering_path;reference;;yandex;rendering;True;отрисовка | рендеринг | визуализация | отображение
+18_rendering_path;reference;;yandex;parsing;True;синтаксический анализ | разбор
+18_rendering_path;reference;;yandex;frame;True;кадр
+18_rendering_path;reference;;yandex;frames;True;кадр
+18_rendering_path;reference;;reference;frequency;True;частота
+18_rendering_path;reference;;reference;server;True;сервер
+18_rendering_path;reference;;reference;request;True;запрос
+18_rendering_path;reference;;reference;requests;True;запрос
+18_rendering_path;reference;;reference;response;True;ответ
+18_rendering_path;reference;;reference;browser;True;браузер
+18_rendering_path;reference;;reference;resources;True;ресурс
+18_rendering_path;reference;;reference;performance;True;производительность
+18_rendering_path;reference;;reference;rendering;True;отрисовка | рендеринг
+18_rendering_path;reference;;reference;parsing;True;парсинга
+18_rendering_path;reference;;reference;frame;True;кадр
+18_rendering_path;reference;;reference;frames;True;кадр
+19_startup_performance;reference;;google;compression;True;сжатие
+19_startup_performance;reference;;google;port;True;порт
+19_startup_performance;reference;;google;server;False;
+19_startup_performance;reference;;google;browser;True;браузер
+19_startup_performance;reference;;google;resource;True;ресурс
+19_startup_performance;reference;;google;performance;True;производительность | быстродействие
+19_startup_performance;reference;;google;rendering;True;отрисовка | рендеринг | отображение
+19_startup_performance;reference;;google;thread;True;поток
+19_startup_performance;reference;;google;main thread;True;основной поток
+19_startup_performance;reference;;yandex;compression;True;сжатие
+19_startup_performance;reference;;yandex;port;True;порт
+19_startup_performance;reference;;yandex;server;False;
+19_startup_performance;reference;;yandex;browser;True;браузер
+19_startup_performance;reference;;yandex;resource;True;ресурс
+19_startup_performance;reference;;yandex;performance;True;производительность | быстродействие
+19_startup_performance;reference;;yandex;rendering;True;рендеринг | отображение
+19_startup_performance;reference;;yandex;thread;True;поток
+19_startup_performance;reference;;yandex;main thread;True;основной поток | главный поток
+19_startup_performance;reference;;reference;compression;True;сжатие
+19_startup_performance;reference;;reference;port;False;
+19_startup_performance;reference;;reference;server;False;
+19_startup_performance;reference;;reference;browser;True;браузер
+19_startup_performance;reference;;reference;resource;True;ресурс
+19_startup_performance;reference;;reference;performance;False;
+19_startup_performance;reference;;reference;rendering;True;рендеринг
+19_startup_performance;reference;;reference;thread;True;поток
+19_startup_performance;reference;;reference;main thread;True;основной поток | главный поток
+20_canvas_images;reference;;google;video;True;видео
+20_canvas_images;reference;;google;channel;False;
+20_canvas_images;reference;;google;server;True;сервер
+20_canvas_images;reference;;google;request;False;
+20_canvas_images;reference;;google;browser;True;браузер
+20_canvas_images;reference;;google;resources;True;ресурс
+20_canvas_images;reference;;google;performance;True;производительность
+20_canvas_images;reference;;google;frame;True;кадр
+20_canvas_images;reference;;google;frames;True;кадр
+20_canvas_images;reference;;yandex;video;True;видео
+20_canvas_images;reference;;yandex;channel;False;
+20_canvas_images;reference;;yandex;server;True;сервер
+20_canvas_images;reference;;yandex;request;False;
+20_canvas_images;reference;;yandex;browser;True;браузер
+20_canvas_images;reference;;yandex;resources;True;ресурс
+20_canvas_images;reference;;yandex;performance;True;производительность
+20_canvas_images;reference;;yandex;frame;True;кадр | фрейм
+20_canvas_images;reference;;yandex;frames;True;кадр | фрейм
+20_canvas_images;reference;;reference;video;True;видео
+20_canvas_images;reference;;reference;channel;False;
+20_canvas_images;reference;;reference;server;True;сервер
+20_canvas_images;reference;;reference;request;True;запрос
+20_canvas_images;reference;;reference;browser;True;браузер
+20_canvas_images;reference;;reference;resources;False;
+20_canvas_images;reference;;reference;performance;False;
+20_canvas_images;reference;;reference;frame;True;кадр
+20_canvas_images;reference;;reference;frames;True;кадр

@@ -1,0 +1,65 @@
+This article shows how to use navigator.mediaDevices.getUserMedia() to access the camera on a computer or mobile phone with getUserMedia() support and take a photo with it.
+
+You can also jump straight to the Demo if you like.
+
+Our HTML interface has two main operational sections: the stream and capture panel and the presentation panel. Each of these is presented side-by-side in its own div to facilitate styling and control. There's a button element (permissions-button) that we can use later in JavaScript to let the user allow or block camera permissions per device using getUserMedia().
+
+The box on the left contains two components: a video element, which will receive the stream from navigator.mediaDevices.getUserMedia(), and a button to start video capture. This is straightforward, and we'll see how it ties together when we get into the JavaScript code.
+
+Next, we have a canvas element into which the captured frames are stored, potentially manipulated in some way, and then converted into an output image file. This canvas is kept hidden by styling the canvas with display: none, to avoid cluttering up the screen — the user does not need to see this intermediate stage.
+
+We also have an img element into which we will draw the image — this is the final display shown to the user.
+
+Now let's take a look at the JavaScript code. We'll break it up into a few bite-sized pieces to make it easier to explain.
+
+We start by setting up various variables we'll be using.
+
+Those variables are:
+
+width : Whatever size the incoming video is, we're going to scale the resulting image to be 320 pixels wide. height : The output height of the image will be computed given the width and the aspect ratio of the stream. streaming : Indicates whether or not there is currently an active stream of video running. video : A reference to the video element. canvas : A reference to the canvas element. photo : A reference to the img element. startButton : A reference to the button element that's used to trigger capture. allowButton : A reference to the button element that's used to control whether the page can access devices or not.
+
+The next task is to get the media stream: we define an event listener that calls MediaDevices.getUserMedia() and requests a video stream (without audio) when the user clicks on the "Allow camera" button. It returns a promise which we attach success and failure callbacks to:
+
+The success callback receives a stream object as input, which is set as our video element's source. Once the stream is linked to the <video> element, we start it playing by calling HTMLMediaElement.play().
+
+The error callback is called if opening the stream doesn't work. This will happen for example if there's no compatible camera connected, or the user denied access.
+
+After calling HTMLMediaElement.play() on the video, there's a (hopefully brief) period of time that elapses before the stream of video begins to flow. To avoid blocking until that happens, we add an event listener to video for the canplay event, which is delivered when the video playback actually begins. At that point, all the properties in the video object have been configured based on the stream's format.
+
+This callback does nothing unless it's the first time it's been called; this is tested by looking at the value of our streaming variable, which is false the first time this method is run.
+
+If this is indeed the first run, we set the video's height based on the size difference between the video's actual size, video.videoWidth, and the width at which we're going to render it, width.
+
+Finally, the width and height of both the video and the canvas are set to match each other by calling Element.setAttribute() on each of the two properties on each element, and setting widths and heights as appropriate. Finally, we set the streaming variable to true to prevent us from inadvertently running this setup code again.
+
+To capture a still photo each time the user clicks the startButton, we need to add an event listener to the button, to be called when the click event is issued:
+
+This method is straightforward: it calls the takePicture() function, defined below in the section Capturing a frame from the stream, then calls Event.preventDefault() on the received event to prevent the click from being handled more than once.
+
+Clearing the photo box involves creating an image, then converting it into a format usable by the img element that displays the most recently captured frame. That code looks like this:
+
+We start by getting a reference to the hidden canvas element that we use for offscreen rendering. Next we set the fillStyle to #aaaaaa (a fairly light gray), and fill the entire canvas with that color by calling fillRect().
+
+Last in this function, we convert the canvas into a PNG image and call photo.setAttribute() to make our captured still box display the image.
+
+There's one last function to define, and it's the point to the entire exercise: the takePicture() function, whose job it is to capture the currently displayed video frame, convert it into a PNG file, and display it in the captured frame box. The code looks like this:
+
+As is the case any time we need to work with the contents of a canvas, we start by getting the 2D drawing context for the hidden canvas.
+
+Then, if the width and height are both non-zero (meaning that there's at least potentially valid image data), we set the width and height of the canvas to match that of the captured frame, then call drawImage() to draw the current frame of the video into the context, filling the entire canvas with the frame image.
+
+This takes advantage of the fact that the HTMLVideoElement interface looks like an HTMLImageElement to any API that accepts an HTMLImageElement as a parameter, with the video's current frame presented as the image's contents.
+
+Once the canvas contains the captured image, we convert it to PNG format by calling HTMLCanvasElement.toDataURL() on it; finally, we call photo.setAttribute() to make our captured still box display the image.
+
+If there isn't a valid image available (that is, the width and height are both 0), we clear the contents of the captured frame box by calling clearPhoto().
+
+Click "Allow camera" to select an input device and allow the page to access the camera. Once video starts, you can click "Capture photo" to capture a still from the stream as an image drawn to the canvas on the right:
+
+Since we're capturing images from the user's webcam by grabbing frames from a video element, we can apply fun CSS filter effects to the video with filters. These filters range from basic (making the image black and white) to complex (Gaussian blurs and hue rotation).
+
+For the video filters to be applied to the photo, the takePicture() function needs the following changes.
+
+You can play with this effect using, for example, the Firefox developer tools' style editor; see Edit CSS filters for details on how to do so.
+
+You can, if needed, restrict the set of permitted video sources to a specific device or set of devices. To do so, call MediaDevices.enumerateDevices. When the promise is fulfilled with an array of MediaDeviceInfo objects describing the available devices, find the ones that you want to allow and specify the corresponding deviceId or deviceIds in the MediaTrackConstraints object passed into getUserMedia().

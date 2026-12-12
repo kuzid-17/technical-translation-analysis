@@ -1,0 +1,3 @@
+﻿mode;system;bleu_count;bleu_mean;bleu_median;cosine_count;cosine_mean;cosine_median;term_coverage_count;term_coverage_mean;term_coverage_median;mattr50_count;mattr50_mean;mattr50_median;length_ratio_count;length_ratio_mean;length_ratio_median
+reference;google;20;21.44925273;20.11628311;20;0.84351536;0.85830984;20;0.93672448;0.97222222;20;0.81951277;0.82831154;20;1.03422634;1.04618363
+reference;yandex;20;20.91704452;20.01612437;20;0.84743050;0.86780132;20;0.94616892;1.00000000;20;0.81809792;0.82106394;20;1.06597089;1.07873449
